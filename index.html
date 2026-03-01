@@ -1,0 +1,90 @@
+<DOCTYPE html>
+<html>
+    <head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:#FDF6E3;
+            text-align:center;
+            margin: 0;
+        }
+
+        header{
+            background-color: darkgreen;
+            color:gold;
+            padding: 25px;
+        }
+        h1 {
+            margin:0;
+        }
+        button {
+            background-color: #1B5E20;
+            color: #FDF6E3;
+            padding: 12px 25px;
+            border: 2px solid #C9A227;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        button{
+            background-color: #2E7D32;
+        }
+    #string{
+        margin-top: 25px;
+        font-size: 22px;
+        direction: ltr;
+        text-align: left;
+        padding: 20px;
+        background: white;
+        width: 80%;
+        margin-left: auto;
+        margin-right: auto;
+        border-radius: 12px;
+        border: 3px solid #C9A227;
+    }
+    footer{
+        margin-top: 40px;
+        padding: 15px;
+        background-color: #1B5E20;
+        color: #C9A227;
+    }
+    </style>
+    </head>
+<body>
+    <title>Kumpulan Do'a Buka Puasa & Sahur Dibulan Ramadhan</title>
+</body>
+    <h1>Do'a Buka Puasa & Sahur</h1>
+    <button onclick="Bp()">Do'a Buka Puasa</button>
+    <button onclick="Sh()">Do'a Sahur</button>
+
+    <div id="string"></div>
+
+    <script>
+        function Bp() {
+            document.getElementById("string").innerHTML=
+            "<h3>Do'a atau niat puasa</h3>"+
+            "<h4>1. Do'a atau niat puasa</h4>"+
+            "<p><em>Nawaitu shauma ghadin an'adaa'i fardhi syahri romadooni haadihis sanati lillaahita'ala</em></p>"+
+            "<p>Artinya: Aku berniat puasa esok hari demi menunaikan kewajiban bulan ramadhan tahun ini karena Allah ta'ala."+
+            "<h4>2. Doa buka puasa</h3>"+
+            "<p><em>Allahumma laka shumtu wabika aamantu wa'ala rizqika afthortu birahmatikayaa arhamarrahimin</em></p>"+
+            "<p>Artinya: 'Ya Allah, karena-Mu aku berpuasa, dengan-Mu aku beriman, dan dengan rezeki-Mu aku berbuka.'</p>";
+            
+        }
+
+        function Sh() {
+            document.getElementById("string").innerHTML=
+            "<h3>Do'a Sahur</h3>"+
+            "<h4>1. Do'a sebelum makan sahur</h4>"+
+            "<p><em>Nawaitu bi akli hadzaa tha'aami sunnatan sahuri</em></p>"+
+            "<p>Artinya: 'Aku niat makan makanan ini sebagai sunnah sahur'</p>"+
+            "<h4>2. Do'a setelah makan sahur</h4>"+
+            "<p><em>Alhamdulillahilladzii ath'amanaa wasaqoonaa waza'alnaa minal muslimiin</em></p>"+
+            "<p>Artinya: 'Segala puji bagi Allah,yang telah memberi kami makan dan minum, dan menjadikan kami orang-orang islam.'(HR.Abu Dawud & at-Tirmidzi)</p>";
+        }
+       
+    </script>
+</html>
